@@ -10,8 +10,8 @@ The course covers fundamental and advanced techniques in image analysis, from ba
 | :--- | :--- | :---: |
 | **Ex 01: Segmentation** | Thresholding and object indexing. | ✅ |
 | **Ex 02: Features** | Computing moments and object features. | ✅ |
-| **Ex 03: Classification** | Using etalons for object classification. | 🚧 |
-| **Ex 04: K-Means** | Clustering features for simple classification. | 📅 |
+| **Ex 03: Classification** | Using etalons for object classification. | ✅ |
+| **Ex 04: K-Means** | Clustering features for simple classification. | ✅ |
 | **Ex 05: BP Neural Network** | Implementing a Back Propagation NN from scratch. | 📅 |
 | **Ex 06: PyTorch NN** | Building a classifier using the PyTorch framework. | 📅 |
 | **Ex 07: MNIST Detection** | Sliding window for number detection and classification. | 📅 |
